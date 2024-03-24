@@ -3,42 +3,38 @@
 观看该项目可点击视频：www.bibi.com
 
 ### 项目介绍
+
 产品来源于本人的实际需求，原本是想买向日葵的开机棒，但看了下价格99RMB，对我来说太贵了，于是便想用ESP32做一款低成本的远程开机模块。
+
 **主要特性：**
+
 1. 采用WakeOnLan报文唤醒电脑，所以需要模块与电脑在同一网段内。
 2. 采用WIFI连接，不需要连接网线，只需提供5V供电即可。
 3. 可利闲置的ESP32-S模块，硬件成本极低。
 4. 软硬件开源，按服务时长收费。
 
-#### 软件架构
+### 硬件说明
 软件架构说明
 
 
-#### 安装教程
+### 软件说明
 
 1.  xxxx
 2.  xxxx
 3.  xxxx
 
-#### 使用说明
+### 使用说明
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+**程序烧录：**
 
-#### 参与贡献
+1. 使用USB-Typc连接线，把设备连接到电脑的USB口上。
+2. 安装CH340驱动文件。
+3. 同时按下电路板上BOOT和复位按钮，之后首先松开复位按钮，再松开BOOT按钮，让ESP32进入Boot模式。
+4. 下载整个工程后，进入“ESP32烧录”文件夹，打开“烧录指令.txt”文件并复制其中的指令。
+5. 在“ESP32烧录”目录下打开windows终端，并把上一步复制到的指令粘贴到终端中。
+6. 修改指令中COM口编号，改写成实际设备的COM口编号。
+7. 回车运行指令，烧录程序。
 
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
+### 参与贡献
 
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+1. 吕桐
