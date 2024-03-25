@@ -39,6 +39,10 @@
 
 ![输入图片说明](3.Images/ESP32-S.jpg)
 
+![输入图片说明](3.Images/ESP32CAM.png)
+
+![输入图片说明](3.Images/ESP-WROOM-32S.png)
+
 ### 软件说明
 
 **ESP32-S固件：**
