@@ -1,6 +1,6 @@
 # 远程开机精灵
 
-观看该项目可点击视频：www.bibi.com
+观看该项目可点击视频：www.xxxxxxxx.com
 
 ### 项目介绍
 
