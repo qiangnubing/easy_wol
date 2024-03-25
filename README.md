@@ -43,7 +43,11 @@
 
 **ESP32-S固件：**
 
+ESP32程序使用Arduino IDE编写，其中用到的第三方库有：WakeOnLan(发送唤醒包)、PubSubClient(用于MQTT通信)、ArduinoJSON(用于数据解析)。
+
 **控制器软件：**
+
+设参软件程序使用Pycharm IDE编写，其中用到的第三方库有：paho.mqtt(用于串口通信)。
 
 ### 使用说明
 
