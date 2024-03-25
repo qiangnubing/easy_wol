@@ -37,9 +37,7 @@
 
 满足核心模块为ESP32-S的开发板即可，如ESP32CAM、ESP-WROOM-32S等。
 
-![输入图片说明](3.Images/ESP32-S.jpg)
-![输入图片说明](3.Images/ESP32CAM.png)
-![输入图片说明](3.Images/ESP-WROOM-32S.png)
+![输入图片说明](3.Images/ESP32-S.jpg) ![输入图片说明](3.Images/ESP32CAM.png) ![输入图片说明](3.Images/ESP-WROOM-32S.png)
 
 ### 软件说明
 
