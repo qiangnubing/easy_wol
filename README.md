@@ -45,9 +45,9 @@
 
 ESP32程序使用Arduino IDE编写，其中用到的第三方库有：WakeOnLan(发送唤醒报文)、PubSubClient(用于MQTT通信)、ArduinoJSON(用于数据解析)。
 
-**控制器软件：**
+**远程控制软件：**
 
-设参软件程序使用Pycharm IDE编写，其中用到的第三方库有：paho.mqtt(用于MQTT通信)。
+软件使用Pycharm IDE编写，其中用到的第三方库有：paho.mqtt(用于MQTT通信)。
 
 ### 使用说明
 
@@ -80,11 +80,11 @@ ESP32程序使用Arduino IDE编写，其中用到的第三方库有：WakeOnLan(
 
 ![输入图片说明](3.Images/%E4%B8%80%E9%94%AE%E9%85%8D%E7%BD%91%E5%B0%8F%E7%A8%8B%E5%BA%8F.jpg)
 
-**控制软件说明：**
+**远程控制软件说明：**
+
+软件非常简单，只有一个主界面，如下图所示：
 
 ![输入图片说明](3.Images/%E6%8E%A7%E5%88%B6%E8%BD%AF%E4%BB%B6.png)
-
-远程控制软件，如上图所示，界面非常简单。
 
 1. MAC-ID号：需要填写唤醒精灵的ID号，设备运行开始会在串口(波特率115200)中打印出来，如下图所示。
 
