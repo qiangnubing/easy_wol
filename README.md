@@ -1,3 +1,5 @@
+[English](README_EN.md) | **简体中文**
+
 # 远程开机精灵
 
 
